@@ -1,0 +1,19 @@
+<resources>
+  <string name="app_name">People &amp; Gifts</string>
+  <string name="name_hint">Name</string>
+  <string name="relationship_hint">Relationship</string>
+  <string name="birthday_hint">Birthday</string>
+  <string name="likes_hint">Likes (Vorlieben)</string>
+  <string name="ideas_hint">Gift ideas</string>
+  <string name="save">Save</string>
+  <string name="update">Update</string>
+  <string name="delete">Delete</string>
+  <string name="export_ics">Export (.ics)</string>
+  <string name="share_ics">Share to calendar</string>
+  <string name="empty">No people yet</string>
+  <string name="editing">Editing:</string>
+  <string name="help">Help</string>
+  <string name="sort_upcoming">Sort by upcoming birthdays</string>
+  <string name="sort_name">Sort A–Z</string>
+  <string name="help_text">Add people with birthdays and preferences.\nExport to save .ics, or Share to send it to Proton Calendar.</string>
+</resources>
